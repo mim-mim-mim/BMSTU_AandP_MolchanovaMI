@@ -1,0 +1,6 @@
+build/
+*.o
+*.user
+.qtcreator/
+CMakeCache.txt
+CMakeFiles/
